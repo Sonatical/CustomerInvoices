@@ -1,0 +1,16 @@
+C:\Users\CHilsgen1s\Desktop\CustomerInvoices\CustomerInvoices\bin\Debug\net7.0-windows\CustomerInvoices.exe
+C:\Users\CHilsgen1s\Desktop\CustomerInvoices\CustomerInvoices\bin\Debug\net7.0-windows\CustomerInvoices.deps.json
+C:\Users\CHilsgen1s\Desktop\CustomerInvoices\CustomerInvoices\bin\Debug\net7.0-windows\CustomerInvoices.runtimeconfig.json
+C:\Users\CHilsgen1s\Desktop\CustomerInvoices\CustomerInvoices\bin\Debug\net7.0-windows\CustomerInvoices.dll
+C:\Users\CHilsgen1s\Desktop\CustomerInvoices\CustomerInvoices\bin\Debug\net7.0-windows\CustomerInvoices.pdb
+C:\Users\CHilsgen1s\Desktop\CustomerInvoices\CustomerInvoices\obj\Debug\net7.0-windows\CustomerInvoices.frmCustomerInvoices.resources
+C:\Users\CHilsgen1s\Desktop\CustomerInvoices\CustomerInvoices\obj\Debug\net7.0-windows\CustomerInvoices.csproj.GenerateResource.cache
+C:\Users\CHilsgen1s\Desktop\CustomerInvoices\CustomerInvoices\obj\Debug\net7.0-windows\CustomerInvoices.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\CHilsgen1s\Desktop\CustomerInvoices\CustomerInvoices\obj\Debug\net7.0-windows\CustomerInvoices.AssemblyInfoInputs.cache
+C:\Users\CHilsgen1s\Desktop\CustomerInvoices\CustomerInvoices\obj\Debug\net7.0-windows\CustomerInvoices.AssemblyInfo.cs
+C:\Users\CHilsgen1s\Desktop\CustomerInvoices\CustomerInvoices\obj\Debug\net7.0-windows\CustomerInvoices.csproj.CoreCompileInputs.cache
+C:\Users\CHilsgen1s\Desktop\CustomerInvoices\CustomerInvoices\obj\Debug\net7.0-windows\CustomerInvoices.dll
+C:\Users\CHilsgen1s\Desktop\CustomerInvoices\CustomerInvoices\obj\Debug\net7.0-windows\refint\CustomerInvoices.dll
+C:\Users\CHilsgen1s\Desktop\CustomerInvoices\CustomerInvoices\obj\Debug\net7.0-windows\CustomerInvoices.pdb
+C:\Users\CHilsgen1s\Desktop\CustomerInvoices\CustomerInvoices\obj\Debug\net7.0-windows\CustomerInvoices.genruntimeconfig.cache
+C:\Users\CHilsgen1s\Desktop\CustomerInvoices\CustomerInvoices\obj\Debug\net7.0-windows\ref\CustomerInvoices.dll
